@@ -2,7 +2,7 @@
 
 Cleans up a messy rent roll, asks a person before it touches money, and drafts the note back to the client.
 
-[Try it in your browser](https://abhishek1011.lovable.app/labs/rent-roll-agent.html). It is one of the three agents in [Agent Lab](https://github.com/abhishekrajpura/agent-lab).
+[Try it in your browser](https://abhishek1011.lovable.app/labs/rent-roll-agent.html). It is one of the three agents in [AI Labs](https://github.com/abhishekrajpura/ai-labs).
 
 ```bash
 open index.html           # run it
