@@ -1,0 +1,2 @@
+const fs=require('fs');const t=fs.readFileSync('template.html','utf8');const s=fs.readFileSync('suite.js','utf8');const br=fs.readFileSync('../shared/claude-bridge.js','utf8');
+if(/<\/script/i.test(s+br))throw new Error('script');fs.writeFileSync('index.html',t.replace('/*THEME*/',()=>fs.readFileSync('../shared/theme.css','utf8')).replace('/*SUITE*/',()=>s).replace('/*BRIDGE*/',()=>br).replace('/*FOCUS*/',()=>fs.readFileSync('../shared/keep-focus.js','utf8')));console.log('ok');
