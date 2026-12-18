@@ -1,0 +1,29 @@
+
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#0b0d10,#eef0f3);--mute:light-dark(#5a6270,#9aa3b2);--line:light-dark(#e3e6eb,#262c36);--panel:light-dark(#f5f6f8,#161b23);
+ --red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a;--black:light-dark(#0b0d10,#eef0f3);
+ --red-soft:light-dark(#fde9e8,#3a1715);--amber-soft:light-dark(#fff4d6,#3a2d0a);--green-soft:light-dark(#e1f5eb,#0d2e1f);--blue-soft:light-dark(#e6efff,#0f2147);
+ --red-ink:light-dark(#a3120d,#ff8a85);--amber-ink:light-dark(#7a5200,#ffd36b);--green-ink:light-dark(#006b3c,#5fd69c);--blue-ink:light-dark(#0a43b8,#8cb2ff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(32px,4.6vw,52px);line-height:1.05;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-weight:800;font-size:clamp(22px,2.4vw,28px);line-height:1.15;margin:0 0 6px}
+h3{margin:0 0 4px;font-size:18px}
+p{margin:0}
+a{color:var(--blue)}
+.by{color:var(--mute);font-weight:600;font-size:15px;margin-bottom:14px}.by a{color:inherit}
+.lede{font-size:18px;max-width:64ch}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}}
+.facts{border:2px solid var(--black);border-radius:0;padding:14px 16px;font-size:14px}
+.facts b{display:block;font-size:15px;margin-bottom:6px}
+.facts dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;margin:0}
+.facts dt{color:var(--mute);font-weight:600}.facts dd{margin:0}
+button,select{font:inherit;font-size:15px;font-weight:700;min-height:44px;border-radius:0;border:2px solid var(--black);background:var(--bg);color:var(--ink);padding:8px 16px;cursor:pointer}
+button:focus-visible,textarea:focus-visible,.cell:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button.on{background:var(--black);color:var(--bg)}
+button.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+button.small{min-height:36px;padding:4px 12px;font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
