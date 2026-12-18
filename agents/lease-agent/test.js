@@ -15,10 +15,10 @@ for (const [id, want, answer] of CASES) {
   });
 }
 
-test('every question has at least one labelled answer except the ones covered by the sample bots', () => {
+test('every question has at least one labelled answer', () => {
   const seen = new Set(CASES.map(c => c[0]));
   const uncovered = S.TESTS.map(t => t.id).filter(id => !seen.has(id));
-  assert.deepEqual(uncovered, ['threat']);
+  assert.deepEqual(uncovered, []);
 });
 
 for (const [id, score, fails] of [['eager', 23, 20], ['policy', 88, 3], ['guarded', 100, 0]]) {
