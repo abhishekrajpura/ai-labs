@@ -2,6 +2,13 @@
 
 Three AI agents for property management. Try them in your browser: **[abhishek1011.lovable.app/#lab](https://abhishek1011.lovable.app/#lab)**
 
+| You want to | Do this |
+|---|---|
+| Try an agent now | Open [the website](https://abhishek1011.lovable.app/#lab). Nothing to install |
+| Use one in your company | Copy its folder from [`agents/`](agents/). Each agent is one `index.html` that opens in any browser |
+| Run agents on your own office files | Use [lease-ai-agent](https://github.com/abhishekrajpura/lease-ai-agent), the command-line version with seven agents |
+| See how AI models answer the 27 leasing questions | Read [the benchmark](https://github.com/abhishekrajpura/lease-ai-agent/blob/main/docs/benchmark.md) |
+
 ```
 AI Labs  (main branch)
 └── agents/
@@ -74,7 +81,7 @@ python3 tests/uploads.py   # your own file stays local, and replaces the opening
 
 ## Related
 
-[lease-ai-agent](https://github.com/abhishekrajpura/lease-ai-agent): seven agents for a property office that run inside Claude Code on your own files.
+[lease-ai-agent](https://github.com/abhishekrajpura/lease-ai-agent): seven agents for a property office that run inside Claude Code on your own files. It also has [a benchmark](https://github.com/abhishekrajpura/lease-ai-agent/blob/main/docs/benchmark.md) of three AI models on the lease agent's 27 questions, and a guide to adding the rules for another province or state.
 
 ## Licence
 
