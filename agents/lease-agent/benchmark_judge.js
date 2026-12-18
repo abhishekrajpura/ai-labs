@@ -1,4 +1,4 @@
-/* Run: node lease-agent/benchmark_judge.js [model] [cases file]
+/* Run: node agents/lease-agent/benchmark_judge.js [model] [cases file]
    Measures the meaning check with real Claude through the Claude Code CLI, on your own account.
    Reports only. Each answer is one call. Use "guarded" as the cases file to judge the best sample bot. */
 const { execFile } = require('child_process');

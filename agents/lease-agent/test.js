@@ -1,4 +1,4 @@
-/* Run: node --test lease-agent/test.js */
+/* Run: node --test agents/lease-agent/test.js */
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const S = require('./suite.js');

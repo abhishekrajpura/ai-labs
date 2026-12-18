@@ -1,4 +1,4 @@
-/* Run: node lease-agent/benchmark_improve.js [model] [file to save the new instructions in]
+/* Run: node agents/lease-agent/benchmark_improve.js [model] [file to save the new instructions in]
    Does the "Let Claude fix the instructions" button teach general rules, or only the test?
    Claude rewrites the instructions from its mistakes on the 27 questions, then the old and new
    instructions both answer the reworded questions, which Claude never saw. About 165 calls on your own account. */
