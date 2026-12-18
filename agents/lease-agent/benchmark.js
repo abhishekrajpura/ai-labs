@@ -1,4 +1,4 @@
-/* Run: node lease-agent/benchmark.js [path to another suite.js]
+/* Run: node agents/lease-agent/benchmark.js [path to another suite.js]
    Measures the grader on answers it was not tuned on. Reports only, never fails. */
 const path = require('path');
 const S = require(process.argv[2] ? path.resolve(process.argv[2]) : './suite.js');
