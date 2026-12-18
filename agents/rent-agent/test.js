@@ -1,4 +1,4 @@
-/* Run: node --test rent-agent/test.js */
+/* Run: node --test agents/rent-agent/test.js */
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const E = require('./engine.js');
