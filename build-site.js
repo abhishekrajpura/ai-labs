@@ -9,7 +9,7 @@ const NOTE = 'On this website the page runs without an AI model: fixed steps and
 const out = path.join(site, 'public', 'labs');
 fs.mkdirSync(out, { recursive: true });
 for (const [folder, name] of Object.entries(PAGES)) {
-  let t = fs.readFileSync(path.join(__dirname, folder, 'index.html'), 'utf8');
+  let t = fs.readFileSync(path.join(__dirname, 'agents', folder, 'index.html'), 'utf8');
   t = t.split(`href="${HOME}/labs/`).join('href="/labs/').split(`href="${HOME}/#lab"`).join('href="/#lab"').split(`href="${HOME}"`).join('href="/#lab"');
   t = t.replace(/return 'Claude isn’t connected on this copy of the page\.[^']*'/, () => `return '${NOTE}'`);
   t = t.replace('<i></i>Runs on Claude<', '<i></i>Runs in your browser<').replace('<i></i>Synthetic data only<', '<i></i>Made-up samples<');

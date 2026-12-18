@@ -52,7 +52,7 @@ def open_page(browser, name, view="desktop", claude=False):
     page.route("**/*", lambda r: r.continue_() if r.request.url.startswith(("file:", "blob:")) else r.abort())
     if claude:
         page.add_init_script(CLAUDE)
-    page.goto((ROOT / name / "index.html").as_uri())
+    page.goto((ROOT / "agents" / name / "index.html").as_uri())
     return page, errors
 
 

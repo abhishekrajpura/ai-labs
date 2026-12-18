@@ -6,7 +6,7 @@ import tempfile
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGE = (ROOT / "document-agent" / "index.html").as_uri()
+PAGE = (ROOT / "agents" / "document-agent" / "index.html").as_uri()
 # A stand-in for Claude that records every prompt it is sent
 CLAUDE = """window.__sent=[];const s=async p=>{window.__sent.push(JSON.stringify(p));
 return{text:'{"say":"x","calls":[{"tool":"search_documents","input":{"query":"chickens"}}]}'}};
@@ -61,7 +61,7 @@ def own_file_replaces_the_opening_demo():
         browser = p.chromium.launch(channel="chrome")
         for wait in (300, 1500, 3500):
             page = browser.new_page()
-            page.goto((ROOT / "rent-agent" / "index.html").as_uri())
+            page.goto((ROOT / "agents" / "rent-agent" / "index.html").as_uri())
             page.wait_for_timeout(wait)
             assert page.evaluate("__agent.T.running"), "the demo should still be playing"
             assert page.locator("#file").is_enabled()
