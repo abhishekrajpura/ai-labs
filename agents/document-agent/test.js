@@ -1,4 +1,4 @@
-/* Run: node --test document-agent/test.js */
+/* Run: node --test agents/document-agent/test.js */
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { DOCS, EVAL, HELDOUT } = require('./docs.js');
