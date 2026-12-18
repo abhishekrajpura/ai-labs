@@ -1,0 +1,25 @@
+name: test
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit tests for each agent in this branch
+        run: |
+          for agent in lease-agent rent-agent document-agent; do
+            if [ -f "$agent/test.js" ]; then node --test "$agent/test.js"; fi
+          done
+      - name: Each page is built from its current source
+        run: |
+          for agent in lease-agent rent-agent document-agent; do
+            if [ -f "$agent/build.js" ]; then (cd "$agent" && node build.js); fi
+          done
+          git diff --exit-code

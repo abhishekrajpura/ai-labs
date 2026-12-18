@@ -1,0 +1,54 @@
+/* Theme layer: matches abhishek1011.lovable.app (paper, ink, yellow highlight, Archivo + IBM Plex Mono, square cards, hard offset shadows) */
+:root{color-scheme:light;--bg:#f3f0e8;--ink:#141414;--mute:#5f5b52;--line:#d3cdbe;--panel:#fffdf7;--black:#141414;--hl:#ffe14a;
+ --blue:#141414;--blue-soft:#fff3b8;--blue-ink:#141414;--red:#cf2e2e;--red-soft:#f8ded8;--red-ink:#9e1f1f;--amber:#e09600;--amber-soft:#fbedc9;--amber-ink:#7a5200;
+ --green:#0b7a55;--green-soft:#d9ece2;--green-ink:#075c40;--m:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+body{background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,-apple-system,'Segoe UI',sans-serif}
+::selection{background:var(--hl);color:var(--ink)}
+a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px}
+h1{font-weight:900;font-size:clamp(38px,6.2vw,78px);line-height:.94;letter-spacing:-.04em}
+h1 mark{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 84%/100% 34%;color:inherit;padding:0 .04em}
+h2{font-weight:900;letter-spacing:-.025em}
+h3{font-weight:800;letter-spacing:-.01em}
+.by{font:500 12px/1.5 var(--m);text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+button,select,.btn{border-radius:0;background:var(--panel);transition:transform .08s,box-shadow .12s,background .12s}
+button:hover:not(:disabled),.btn:hover{box-shadow:3px 3px 0 var(--ink);transform:translate(-1px,-1px)}
+button:active:not(:disabled),.btn:active{box-shadow:none;transform:translate(1px,1px)}
+button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+button.primary,.btn.primary{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+button.primary:hover:not(:disabled),.btn.primary:hover{box-shadow:4px 4px 0 var(--hl),4px 4px 0 2px var(--ink)}
+textarea,input[type=text],input[type=search],input:not([type]){background:var(--panel)}
+:focus-visible{outline-color:var(--ink)!important}
+.facts,.src,.board,.mail,.detail,.card,.viewer{background:var(--panel);box-shadow:6px 6px 0 var(--ink)}
+details{background:var(--panel)}
+.lab{gap:0;border:2px solid var(--ink);display:inline-flex;max-width:100%;background:var(--ink);gap:2px}
+.lab a{border:0;border-radius:0;background:var(--panel);font:600 12px/1.2 var(--m);text-transform:uppercase;letter-spacing:.05em;min-height:38px;padding:6px 12px}
+.lab a:hover{background:var(--hl)}
+.lab a.root{background:var(--ink);color:var(--hl)}.lab a.root:hover{text-decoration:underline}
+.lab a[aria-current]{background:var(--hl);color:var(--ink)}
+/* masthead + ticker, as on the portfolio site */
+.tick{background:var(--ink);color:var(--bg);font:500 12px/1 var(--m);white-space:nowrap;overflow:hidden;display:flex}
+.tick span{padding:10px 16px;display:inline-flex;gap:10px;align-items:center;text-transform:uppercase;letter-spacing:.06em}
+.tick span i{width:9px;height:9px;background:var(--hl);display:inline-block}
+.tick .k{background:var(--hl);color:var(--ink);font-weight:600}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.logo{display:flex;gap:10px;align-items:center;font:900 15px/1.02 Archivo,system-ui,sans-serif;letter-spacing:-.01em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.logo .lm{display:grid;gap:2px}.logo .lm i{display:block;width:26px;height:7px;background:var(--ink)}.logo .lm i:nth-child(2){width:18px}
+.logo .lm i:nth-child(3){background:var(--hl);outline:1.5px solid var(--ink);outline-offset:-1.5px}
+.mast .mr{display:flex;gap:14px;align-items:center;font:500 12px var(--m);text-transform:uppercase;letter-spacing:.06em}
+.mast .mr a{text-decoration:none;background:var(--hl);border:2px solid var(--ink);padding:6px 10px;font-weight:600}
+.mast .mr a:hover{box-shadow:3px 3px 0 var(--ink);transform:translate(-1px,-1px)}
+@media(max-width:560px){.mast .mr .lbl{display:none}}
+.tick span{flex:none}
+.lab{width:fit-content}
+@media(max-width:700px){.lab{display:grid;grid-template-columns:minmax(0,1fr);width:100%}}
+/* what the agent does by itself, under every header */
+.does{background:var(--ink);color:var(--bg);padding-top:26px;padding-bottom:26px}
+h1 mark{white-space:nowrap}
+.does .doeshead{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between;margin-bottom:18px}
+.does h2{margin:0;color:var(--hl)}
+.does .doeshead p{margin:0;font-size:14px;max-width:56ch}
+.does ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.does li{border-top:3px solid var(--hl);padding-top:10px;display:grid;gap:4px;align-content:start;font-size:15px;line-height:1.45}
+.does li b{font:800 17px/1.2 Archivo,system-ui,sans-serif}
+@media(max-width:900px){.does ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.does ol{grid-template-columns:minmax(0,1fr);gap:14px}}
